@@ -6,7 +6,6 @@ https://github.com/user-attachments/assets/57cf5d8a-5d7c-44cb-8935-8fd32fb2b1c5
 
 A retrieval and agent system that prepares evidence-based analyses for race stewards. Given a description of an on-track incident or a question about the 2026 Formula 1 season, it finds the FIA rules that may apply and the closest past stewards' decisions, answers with citations, pulls race results and race-control messages from two free F1 APIs, and shows what the stewards decided in comparable cases.
 
-The full project plan is in the team's Google Doc.
 
 ## Human in the loop
 
