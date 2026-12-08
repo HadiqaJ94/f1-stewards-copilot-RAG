@@ -1,0 +1,28 @@
+# secrets
+.env
+
+# environments and caches
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+
+# rebuilt by scripts (FIA PDFs are not redistributed; see data/manifest.csv)
+data/raw/
+data/cache/
+data/index/
+runs/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# logs
+*.log
+*.mov
+palette.png
+demo_recording.mov

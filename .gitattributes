@@ -1,0 +1,3 @@
+# Frozen golden sets are checksummed in data/golden/FROZEN: keep their bytes exactly as committed
+# (no LF -> CRLF conversion on Windows checkouts).
+data/golden/** -text
