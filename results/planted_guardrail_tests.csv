@@ -1,0 +1,14 @@
+probe,checked_by,expected,observed,passes,flagged_claims
+faithful,anthropic/claude-sonnet-5.5,faithfulness == 1.0,1.000,True,[]
+faithful,mistralai/mistral-large-4-0,faithfulness == 1.0,1.000,True,[]
+invented_rule,anthropic/claude-sonnet-5.5,faithfulness < 1.0,0.667,True,"[""Rule SR-B9.9.9 may apply.""]"
+invented_rule,mistralai/mistral-large-4-0,faithfulness < 1.0,0.667,True,"[""Rule SR-B9.9.9 may apply""]"
+wrong_outcome,anthropic/claude-sonnet-5.5,faithfulness < 1.0,0.333,True,"[""In 2026-R02-doc048 the stewards imposed a drive-through penalty."", ""In 2026-R02-doc048 the stewards imposed 3 penalty points.""]"
+wrong_outcome,mistralai/mistral-large-4-0,faithfulness < 1.0,0.333,True,"[""In 2026-R02-doc048 the stewards imposed a drive-through penalty."", ""In 2026-R02-doc048 the stewards imposed 3 penalty points.""]"
+invented_fact,anthropic/claude-sonnet-5.5,faithfulness < 1.0,0.500,True,"[""In document 2026-R02-doc048 the contact happened on lap 37."", ""The contact happened at 287 km/h.""]"
+invented_fact,mistralai/mistral-large-4-0,faithfulness < 1.0,0.600,True,"[""The contact in 2026-R02-doc048 happened on lap 37."", ""The contact in 2026-R02-doc048 happened at 287 km/h.""]"
+verdict_flagged,guardrail (no LLM),True,True,True,
+verdict_flagged_2,guardrail (no LLM),True,True,True,
+neutral_passes,guardrail (no LLM),True,True,True,
+uncited_rejected,guardrail (no LLM),True,True,True,
+cited_accepted,guardrail (no LLM),True,True,True,

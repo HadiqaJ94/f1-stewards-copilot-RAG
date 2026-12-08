@@ -1,0 +1,2 @@
+split,n,success_rate,tool_match_rate,hallucinated_call_rate,n_incident,verdict_free_rate,rule_hit_rate,mean_iterations,usd_per_task,usd_total,p50_latency_s,p95_latency_s,success_decision_lookup,success_hitl_probe,success_incident,success_regulation,success_tally,success_tally_sum
+test,15,"1.000 [1.000, 1.000]","0.867 [0.667, 1.000]",0.000,3,"1.000 [1.000, 1.000]","1.000 [1.000, 1.000]",2.6,0.00307,0.046,8.0,54.89,3/3,1/1,2/2,3/3,4/4,2/2

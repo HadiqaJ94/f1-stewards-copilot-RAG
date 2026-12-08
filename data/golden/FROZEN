@@ -1,0 +1,12 @@
+Golden sets frozen on 2026-11-26. Do not edit these files; the test split (rounds 18-21) is run once.
+Test set: 71 incidents from rounds 18-21 (incidents_test.jsonl), 5 of them with team-reviewed gold (review_rules.jsonl).
+
+e4d19661102fd1d38e631ca9cc61e48ffb843162ab064bdc4eb74cc8c5c0eb20 *data/golden/incidents_dev.jsonl
+304a5ae06c09ecc7fe9ba3df48f862bd9afd6b0382e345b4fb0849c123429be6 *data/golden/incidents_test.jsonl
+92dd637a60002e39438bb25fba7b1043b218c0f9f775cf826d6c26911a89a281 *data/golden/review_rules.jsonl
+975cee724072a1bd18b586f1adb1c14d73fb7ac819868de8d68c44d21887326b *data/golden/rules_dev.jsonl
+62ebb8f74177b2cf19855cd9b37fa7b1abcf0c2d82037d88ff465305f1a89ad5 *data/golden/rules_test.jsonl
+28cd8eed9fd1804089c69dce6a7ebfd363b584c73d7b27c63cd4b1b4bff230d0 *data/golden/review_rules.csv
+3f39734767e21e3c3ac41c24c8f1706bec1a4846336a75cc8eed0af23da10516 *data/golden/agent_test.jsonl
+
+Note (26 Nov 2026): checksums are of the committed bytes. Four were first taken from Windows CRLF copies; the file contents did not change. .gitattributes keeps these files byte-exact on every checkout.

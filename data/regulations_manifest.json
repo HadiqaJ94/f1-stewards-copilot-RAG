@@ -1,0 +1,34 @@
+[
+  {
+    "rulebook": "sporting",
+    "version": "Section B Issue 09, 2026-10-01",
+    "url": "https://www.fia.com/system/files/documents/fia_2026_f1_regulations_-_section_b_sporting_-_iss_09_-_2026-10-01.pdf",
+    "filename": "fia_2026_f1_regulations_-_section_b_sporting_-_iss_09_-_2026-10-01.pdf",
+    "sha256": "5e156f50f1ca529d43551f52e82f5f2872bdfbe088e96fab39b861f6b0704b85",
+    "bytes": 1219142
+  },
+  {
+    "rulebook": "isc",
+    "version": "ISC 2026 clean version, applies from 2026-06-26",
+    "url": "https://www.fia.com/system/files/documents/2026_international_sporting_code_fr-en_clean_version_25.06.2026.pdf",
+    "filename": "2026_international_sporting_code_fr-en_clean_version_25.06.2026.pdf",
+    "sha256": "cd7e9a75c89593ae1c23d670eb14f728be1b776b33483e0d99bea6304fd81a79",
+    "bytes": 1504544
+  },
+  {
+    "rulebook": "appendix_l",
+    "version": "Appendix L 2026, published 2026-06-23",
+    "url": "https://www.fia.com/system/files/documents/appendix_l_2026_publie_le_24_juin_2026.pdf",
+    "filename": "appendix_l_2026_publie_le_24_juin_2026.pdf",
+    "sha256": "08bc5c4ba3c5e3a9c04f216ab6d0e62e411441cee87b160290750569b045e1e8",
+    "bytes": 1572980
+  },
+  {
+    "rulebook": "appendix_b",
+    "version": "Appendix B stewards' penalty guidelines, 2025-05-14",
+    "url": "https://www.fia.com/system/files/documents/appendix_b_to_the_international_sporting_code-_stewards_penalty_guidelines_14.05.2025.pdf",
+    "filename": "appendix_b_to_the_international_sporting_code-_stewards_penalty_guidelines_14.05.2025.pdf",
+    "sha256": "b461a1d44272b02bffe129da6a8ef82f2c2df2fcd760c44a3f995728195fd9a4",
+    "bytes": 235860
+  }
+]
